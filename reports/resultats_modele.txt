@@ -1,0 +1,99 @@
+
+======================================================================
+1. DONNÉES
+======================================================================
+lieux   :   23 lignes brutes ->   23 après nettoyage
+hotels  :   21 lignes brutes ->   21 après nettoyage
+events  :   32 lignes brutes ->   32 après nettoyage
+survey  :  150 lignes brutes ->  150 après nettoyage
+Valeurs manquantes (survey, lieux, hôtels) : 0 0 0
+
+======================================================================
+2. PRÉTRAITEMENT + PCA (profils voyageurs)
+======================================================================
+Variance expliquée par composante (%) : [33.9, 21.1, 14.3, 10.3, 7.1, 5.2, 3.5, 3.1, 1.6, 0.0]
+Composantes pour >= 80 % : 5
+
+======================================================================
+3. K-MEANS : coude et silhouette
+======================================================================
+ k  inertie  silhouette
+ 2 1079.553       0.274
+ 3  828.745       0.295
+ 4  699.845       0.303
+ 5  591.440       0.325
+ 6  555.660       0.314
+ 7  515.945       0.296
+ 8  493.341       0.260
+
+======================================================================
+4. FUZZY C-MEANS : profils voyageurs (c = 3)
+======================================================================
+FPC = 0.470 (1/c = 0.333 : aucune structure ; 1 : partition nette) · 60 itérations
+Profils trouvés : ['Passionné de culture', 'Fan de foot', 'Famille & détente']
+                       age  budget_jour_QAR  duree_jours  score_football  score_culture_arabe  score_divertissement  score_detente
+profil                                                                                                                            
+Famille & détente     40.5           1294.3          5.4             3.8                  5.2                   7.7            7.8
+Fan de foot           29.1           1003.6          5.1             8.4                  4.3                   5.8            3.0
+Passionné de culture  34.7            863.0          4.7             4.0                  8.3                   4.9            5.4
+Silhouette (affectation dure) = 0.265
+
+======================================================================
+5. K-MEDOIDS : segmentation des hôtels
+======================================================================
+               count   min    mean   max
+segment                                 
+Haut de gamme      3  1300  1391.0  1500
+Luxe               2  1700  1750.0  1800
+Économique        16   280   592.0   900
+Hôtels médoïdes : ['Four Seasons Resort and Residences at The Pearl', 'The Chedi Katara Hotel & Resort', 'City Centre Rotana Doha']
+
+======================================================================
+6. DBSCAN GPS : lieux isolés (eps = 10 km, minPts = 3)
+======================================================================
+Zones : 1 · isolés : ['Al Bayt Stadium', 'Souq Al Wakra', 'Al Zubarah Fort']
+
+======================================================================
+7. RÉGRESSION LINÉAIRE MULTIPLE : budget journalier
+======================================================================
+R2 test = 0.675 · MAE = 113 QAR
+Coefficients (QAR par unité) :
+age                       6.0
+duree_jours              35.2
+score_football           19.8
+score_culture_arabe       3.5
+score_divertissement     25.5
+score_detente            11.8
+t_famille               329.5
+t_amis                  162.7
+(profils SIMULÉS : ces métriques valident la méthode, pas le monde réel)
+
+======================================================================
+8. EXEMPLE COMPLET : voyageur fan de foot, 28 ans, entre amis, 5 jours, 800 QAR/jour
+======================================================================
+Profil flou (%) :
+Fan de foot             78.3
+Passionné de culture    14.0
+Famille & détente        7.7
+Budget typique du profil (régression) : 1047 QAR/jour
+
+Matchs retenus :
+      date heure_locale                   affiche           stade
+2025-12-04        17:30       Palestine - Tunisie  Lusail Stadium
+2025-12-05        20:00 Comores - Arabie saoudite Al Bayt Stadium
+2025-12-07        20:00           Qatar - Tunisie Al Bayt Stadium
+
+Hôtels recommandés :
+                                           nom    segment  prix_nuit_QAR  dist_km
+           DoubleTree by Hilton Doha - Al Sadd Économique            450     28.1
+                 Delta Hotels City Center Doha Économique            404     24.2
+Marriott Executive Apartments City Center Doha Économique            500     24.2
+
+Programme :
+  Jour 1 (2025-12-04) [match : Palestine - Tunisie] -> Katara Cultural Village, Lusail Boulevard
+  Jour 2 (2025-12-05) [match : Comores - Arabie saoudite] -> Souq Waqif, Msheireb Downtown Doha
+  Jour 3 (2025-12-06) -> Souq Al Wakra
+  Jour 4 (2025-12-07) [match : Qatar - Tunisie] -> Villaggio Mall, Aspire Tower (Torch Doha)
+  Jour 5 (2025-12-08) -> Al Zubarah Fort
+
+Budget estimé (QAR) : {'Hébergement': 2250, 'Billets de match': 300, 'Activités': 550, 'Repas & transport': 750, 'Total': 3850}

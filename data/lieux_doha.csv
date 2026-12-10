@@ -1,0 +1,24 @@
+﻿id,nom,type,zone,latitude,longitude,score_football,score_culture_arabe,score_divertissement,score_detente,score_famille,cout_estime_QAR,duree_visite_h,statut
+1,Lusail Stadium,stade,Lusail,25.421,51.4906,10,2,3,1,4,100,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+2,Al Bayt Stadium,stade,Al Khor,25.652,51.4872,10,3,3,1,4,100,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+3,Ahmad bin Ali Stadium,stade,Al Rayyan,25.3306,51.3426,10,2,2,1,4,100,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+4,Education City Stadium,stade,Al Rayyan,25.3118,51.4244,10,2,2,1,4,100,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+5,Khalifa International Stadium,stade,Doha,25.2634,51.4485,10,3,3,1,4,100,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+6,Stadium 974,stade,Doha,25.2897,51.5557,10,2,3,2,4,100,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+7,Museum of Islamic Art,culture,Doha,25.2954,51.5391,1,10,2,5,6,30,2.5,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+8,National Museum of Qatar,culture,Doha,25.2953,51.5483,1,9,3,4,8,50,2.5,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+9,Souq Waqif,culture,Doha,25.287,51.533,1,9,6,6,8,80,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+10,The Pearl Qatar,divertissement,Doha,25.3711,51.5513,1,3,8,7,7,150,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+11,Katara Cultural Village,culture,Doha,25.36,51.5256,1,8,6,7,7,60,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+12,Doha Corniche,detente,Doha,25.2975,51.529,1,4,4,10,9,0,2,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+13,MIA Park,detente,Doha,25.2945,51.542,1,4,4,9,9,0,2,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+14,Msheireb Downtown Doha,culture,Doha,25.2874,51.5251,1,7,6,6,6,60,2.5,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+15,Villaggio Mall,divertissement,Doha,25.2603,51.4423,1,1,9,5,9,120,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+16,Aspire Park,detente,Doha,25.264,51.442,2,2,4,9,10,0,2,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+17,Aspire Tower (Torch Doha),divertissement,Doha,25.2636,51.444,2,3,6,5,6,40,1.5,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+18,Qatar National Library,culture,Doha,25.3122,51.4398,1,7,2,6,6,0,2,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+19,Lusail Boulevard,divertissement,Lusail,25.417,51.495,3,2,8,5,7,100,2.5,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+20,Doha City Centre Mall,divertissement,Doha,25.3238,51.531,1,1,9,4,9,120,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+21,Souq Al Wakra,culture,Al Wakra,25.1692,51.6013,1,8,5,7,7,70,2.5,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+22,Al Zubarah Fort,culture,Al Shamal,25.9794,51.0278,1,9,2,6,6,20,3,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider
+23,Hamad International Airport,transport,Doha,25.2731,51.6081,0,0,0,0,0,0,0,coordonnees approx (a verifier sur Google Maps) ; scores et cout = estimation initiale a valider

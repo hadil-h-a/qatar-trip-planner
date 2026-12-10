@@ -1,0 +1,33 @@
+﻿id,tournoi,phase,groupe,date,heure_locale,stade,ville,equipe1,equipe2,categorie_prix_billet,remarque
+1,FIFA Arab Cup 2025,Groupes,A,2025-12-01,16:00,Ahmad bin Ali Stadium,Al Rayyan,Tunisie,Syrie,,
+2,FIFA Arab Cup 2025,Groupes,A,2025-12-01,19:30,Al Bayt Stadium,Al Khor,Qatar,Palestine,,match d'ouverture
+3,FIFA Arab Cup 2025,Groupes,B,2025-12-02,15:00,Khalifa International Stadium,Doha,Maroc,Comores,,
+4,FIFA Arab Cup 2025,Groupes,C,2025-12-02,17:30,Lusail Stadium,Lusail,Egypte,Koweit,,
+5,FIFA Arab Cup 2025,Groupes,B,2025-12-02,20:00,Education City Stadium,Al Rayyan,Arabie saoudite,Oman,,
+6,FIFA Arab Cup 2025,Groupes,D,2025-12-03,15:00,Ahmad bin Ali Stadium,Al Rayyan,Algerie,Soudan,,
+7,FIFA Arab Cup 2025,Groupes,D,2025-12-03,17:30,Stadium 974,Doha,Irak,Bahrein,,
+8,FIFA Arab Cup 2025,Groupes,C,2025-12-03,20:00,Al Bayt Stadium,Al Khor,Jordanie,Emirats arabes unis,,
+9,FIFA Arab Cup 2025,Groupes,A,2025-12-04,17:30,Lusail Stadium,Lusail,Palestine,Tunisie,,
+10,FIFA Arab Cup 2025,Groupes,A,2025-12-04,20:00,Khalifa International Stadium,Doha,Syrie,Qatar,,
+11,FIFA Arab Cup 2025,Groupes,B,2025-12-05,17:30,Education City Stadium,Al Rayyan,Oman,Maroc,,
+12,FIFA Arab Cup 2025,Groupes,B,2025-12-05,20:00,Al Bayt Stadium,Al Khor,Comores,Arabie saoudite,,
+13,FIFA Arab Cup 2025,Groupes,C,2025-12-06,14:00,Ahmad bin Ali Stadium,Al Rayyan,Koweit,Jordanie,,
+14,FIFA Arab Cup 2025,Groupes,D,2025-12-06,16:30,Khalifa International Stadium,Doha,Bahrein,Algerie,,
+15,FIFA Arab Cup 2025,Groupes,D,2025-12-06,19:00,Stadium 974,Doha,Soudan,Irak,,
+16,FIFA Arab Cup 2025,Groupes,C,2025-12-06,21:30,Lusail Stadium,Lusail,Emirats arabes unis,Egypte,,
+17,FIFA Arab Cup 2025,Groupes,A,2025-12-07,20:00,Al Bayt Stadium,Al Khor,Qatar,Tunisie,,
+18,FIFA Arab Cup 2025,Groupes,A,2025-12-07,20:00,Education City Stadium,Al Rayyan,Syrie,Palestine,,
+19,FIFA Arab Cup 2025,Groupes,B,2025-12-08,20:00,Lusail Stadium,Lusail,Maroc,Arabie saoudite,,
+20,FIFA Arab Cup 2025,Groupes,B,2025-12-08,20:00,Stadium 974,Doha,Oman,Comores,,
+21,FIFA Arab Cup 2025,Groupes,C,2025-12-09,17:30,Al Bayt Stadium,Al Khor,Egypte,Jordanie,,
+22,FIFA Arab Cup 2025,Groupes,C,2025-12-09,17:30,Stadium 974,Doha,Emirats arabes unis,Koweit,,
+23,FIFA Arab Cup 2025,Groupes,D,2025-12-09,20:00,Khalifa International Stadium,Doha,Algerie,Irak,,
+24,FIFA Arab Cup 2025,Groupes,D,2025-12-09,20:00,Education City Stadium,Al Rayyan,Bahrein,Soudan,,
+25,FIFA Arab Cup 2025,Quarts de finale,,2025-12-11,17:30,Khalifa International Stadium,Doha,,,,Quart 1
+26,FIFA Arab Cup 2025,Quarts de finale,,2025-12-11,20:30,Lusail Stadium,Lusail,,,,Quart 2
+27,FIFA Arab Cup 2025,Quarts de finale,,2025-12-12,17:30,Education City Stadium,Al Rayyan,,,,Quart 3
+28,FIFA Arab Cup 2025,Quarts de finale,,2025-12-12,20:30,Al Bayt Stadium,Al Khor,,,,Quart 4
+29,FIFA Arab Cup 2025,Demi-finales,,2025-12-15,17:30,Khalifa International Stadium,Doha,,,,Demi-finale 1
+30,FIFA Arab Cup 2025,Demi-finales,,2025-12-15,20:30,Al Bayt Stadium,Al Khor,,,,Demi-finale 2
+31,FIFA Arab Cup 2025,Match pour la 3e place,,2025-12-18,14:00,Khalifa International Stadium,Doha,Arabie saoudite,Emirats arabes unis,,"match abandonne (meteo), declare 0-0 par la FIFA (source : Wikipedia)"
+32,FIFA Arab Cup 2025,Finale,,2025-12-18,19:00,Lusail Stadium,Lusail,Maroc,Jordanie,,Maroc gagne 3-2 apres prolongation (source : Wikipedia)

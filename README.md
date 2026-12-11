@@ -3,7 +3,7 @@
 Chatbot guidé qui organise un séjour à Doha autour d'un grand tournoi de football : profil flou du voyageur, hôtel conseillé, matchs à voir, programme jour par jour et budget estimé. Le travail est fait par des algorithmes de **Data Mining** vus en cours.
 
 > Mini-projet Data Mining — 3 DNI — 2026
-> Membres : _Nom Prénom_, _Nom Prénom_, _Nom Prénom_ — Classe : _3 DNI_
+> Membres : Hadil Hadj Ammar, Etizez Bousrih,  — Classe : _3 DNI_
 
 ## Démo rapide
 
